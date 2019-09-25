@@ -1,5 +1,6 @@
-Swimeo - the future of aquatically themed videos.
+# Swimeo
+_The future of aquatically themed videos._
 
-[MVP List](https://github.com/gmcln-rct/swimeo/wiki/mvp-list)
+* [MVP List](https://github.com/gmcln-rct/swimeo/wiki/mvp-list)
 
-Schema
+* [MVP](https://github.com/gmcln-rct/swimeo/wiki/Schema)
