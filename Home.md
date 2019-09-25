@@ -1,5 +1,5 @@
-# Swimeo
-_The future of aquatically themed videos._
+# Swimeo Design Documents
+### _Swimeo - The future of aquatically themed videos._
 
 * [MVP List](https://github.com/gmcln-rct/swimeo/wiki/mvp-list)
 
