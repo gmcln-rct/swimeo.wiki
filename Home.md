@@ -3,4 +3,4 @@
 
 * [MVP List](https://github.com/gmcln-rct/swimeo/wiki/mvp-list)
 
-* [MVP](https://github.com/gmcln-rct/swimeo/wiki/Schema)
+* [Schema](https://github.com/gmcln-rct/swimeo/wiki/Schema)
