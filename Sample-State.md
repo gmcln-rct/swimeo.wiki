@@ -1,6 +1,18 @@
 ```
 {
   entities: {
+    users: {
+      5: {
+        id: 5,
+        username: "christopher_nolan",
+        created_video_Ids: [1, 3],        
+      },
+      7: {
+        id: 7,
+        username: "francis_ford_coppola",
+        created_video_Ids: [2],
+          }
+    },
     videos: {
       1: {
         id: 1,
@@ -24,18 +36,7 @@
         creator_id: 5,
       },
     },
-    users: {
-      5: {
-        id: 5,
-        username: "christopher_nolan",
-        created_video_Ids: [1, 3],        
-      },
-      7: {
-        id: 7,
-        username: "francis_ford_coppola",
-        created_video_Ids: [2],
-          }
-    },
+
     videoLikes: {
       14: {
         likerId: 7,
@@ -53,8 +54,7 @@
         likerId: 5,
         videoId: 2,
       },
-    }
-  },
+   },
     videoComments: {
       21: {
         userId: 7,
@@ -71,8 +71,6 @@
         videoId: 3,
         body: “So much water!”
       },
-
-    }
   },
   ui: {
     loading: true/false
