@@ -1,0 +1,86 @@
+```
+{
+  entities: {
+    videos: {
+      1: {
+        id: 1,
+        title: "watery waterfalls",
+        description: "this video shows how waterfalls can be extremely watery",
+        video_url: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_1",
+        creator_id: 5,
+      },
+      2: {
+        id: 2,
+        title: "crossing oceans of time",
+        description: "Video of me trying to cross the ocean. It took a long time",
+        video_url: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_2",
+        creator_id: 7,
+      },
+      3: {
+        id: 3,
+        title: "Swimming in Gowanus",
+        description: "Don’t let people tell you these canals are not clean!",
+        video_url: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_3",
+        creator_id: 5,
+      },
+    },
+    users: {
+      5: {
+        id: 11,
+        username: "christopher_nolan",
+        created_video_Ids: [1, 3],        
+      },
+      7: {
+        id: 25,
+        username: "francis_ford_coppola",
+        created_video_Ids: [2],
+          }
+    },
+    videoLikes: {
+      14: {
+        likerId: 7,
+        videoId: 1,
+      },
+      15: {
+        likerId: 7,
+        videoId: 1,
+      },
+      16: {
+        likerId: 5,
+        videoId: 3,
+      },
+	17: {
+        likerId: 5,
+        videoId: 2,
+      },
+    }
+  },
+videoComments: {
+      21: {
+        userId: 7,
+        videoId: 1,
+	body: “This could be the best waterfall video ever.”
+      },
+      22: {
+        userId: 7,
+        videoId: 1,
+        body: “I THOUGHT I know what a great water video was, but then I saw this one....”
+      },
+      23: {
+        userrId: 5,
+        videoId: 3,
+        body: “So much water!”
+      },
+
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    videoForm: ["Video title and description cannot be blank. You have failed to please Swimeo."],
+  },
+  session: { currentUserId: 7 }
+}
+```
