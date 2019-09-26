@@ -26,6 +26,7 @@
 | id              	| integer   	| not null, primary key, unique  	|
 | title         	| string    	| not null, indexed, unique 	|
 | description          	| string    	| not null, indexed, unique 	|
+| video_url          	| string    	| not null, indexed, unique 	|
 | creator_id          	| integer    	| not null, indexed, foreign key	|
 | created_at      	| datetime  	| not null                  	|
 | updated_at      	| datetime  	| not null                  	|
