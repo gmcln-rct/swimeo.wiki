@@ -18,22 +18,22 @@
         id: 1,
         title: "watery waterfalls",
         description: "this video shows how waterfalls can be extremely watery",
-        video_url: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_1",
-        creator_id: 5,
+        videoUrl: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_1",
+        creatorId: 5,
       },
       2: {
         id: 2,
         title: "crossing oceans of time",
         description: "Video of me trying to cross the ocean. It took a long time",
-        video_url: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_2",
-        creator_id: 7,
+        videoUrl: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_2",
+        creatorId: 7,
       },
       3: {
         id: 3,
         title: "Swimming in Gowanus",
         description: "Don’t let people tell you these canals are not clean!",
-        video_url: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_3",
-        creator_id: 5,
+        videoUrl: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_3",
+        creatorId: 5,
       },
     },
 
@@ -59,17 +59,17 @@
       21: {
         userId: 7,
         videoId: 1,
-	body: “This could be the best waterfall video ever.”
+	body: “This could be the best waterfall video ever.”,
       },
       22: {
         userId: 7,
         videoId: 1,
-        body: “I THOUGHT I know what a great water video was, but then I saw this one....”
+        body: “I THOUGHT I know what a great water video was, but then I saw this one....”,
       },
       23: {
-        userrId: 5,
+        userId: 5,
         videoId: 3,
-        body: “So much water!”
+        body: “So much water!”,
       },
   },
   ui: {
