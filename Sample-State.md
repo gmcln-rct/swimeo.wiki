@@ -13,6 +13,7 @@
         created_video_Ids: [2],
           }
     },
+
     videos: {
       1: {
         id: 1,
@@ -34,7 +35,7 @@
         description: "Don’t let people tell you these canals are not clean!",
         videoUrl: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_3",
         creatorId: 5,
-      },
+      }
     },
 
     videoLikes: {
@@ -53,8 +54,9 @@
 	17: {
         likerId: 5,
         videoId: 2,
-      },
+      }
    },
+
     videoComments: {
       21: {
         userId: 7,
@@ -70,7 +72,7 @@
         userId: 5,
         videoId: 3,
         body: “So much water!”,
-      },
+      }
   },
   ui: {
     loading: true/false
