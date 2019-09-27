@@ -9,4 +9,4 @@
 
 * [Backend Routes](https://github.com/gmcln-rct/swimeo/wiki/Backend-Routes)
 
-Frontend Routes
+* [Frontend Routes](https://github.com/gmcln-rct/swimeo/wiki/Frontend-Routes)
