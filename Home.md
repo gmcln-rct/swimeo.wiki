@@ -4,3 +4,7 @@
 * [MVP List](https://github.com/gmcln-rct/swimeo/wiki/mvp-list)
 
 * [Schema](https://github.com/gmcln-rct/swimeo/wiki/Schema)
+
+* [Backend Routes](https://github.com/gmcln-rct/swimeo/wiki/Backend-Routes)
+
+Frontend Routes
