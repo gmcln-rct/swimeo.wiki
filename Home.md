@@ -5,6 +5,8 @@
 
 * [Schema](https://github.com/gmcln-rct/swimeo/wiki/Schema)
 
+* [Sample State](https://github.com/gmcln-rct/swimeo/wiki/Sample-State)
+
 * [Backend Routes](https://github.com/gmcln-rct/swimeo/wiki/Backend-Routes)
 
 Frontend Routes
