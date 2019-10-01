@@ -27,7 +27,11 @@
 * POST /api/likes - like a videos
 * DELETE /api/videos/:videos_id/likes - unlike a videos
 
+* Likes require login
+
 ## `comments`
 * POST /api/videos/:videos_id/comments- like a videos
 * PATCH /api/videos/:videos_id/comments - edit a comment
 * DELETE /api/videos/:videos_id/comments- unlike a videos
+
+* Comments require login
