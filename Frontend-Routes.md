@@ -24,7 +24,7 @@ The following routes will render components between NavBar and Footer within App
 
 * /
    * Splash
-      * videoIndexItem
+      * pricingPlansItem
 
 
 * /watch
