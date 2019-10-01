@@ -4,12 +4,14 @@
     users: {
       5: {
         id: 5,
-        username: "christopher_nolan",
+        first_last_name: "christopher_nolan",
+        email: "supermansucks@aol.com",
         created_video_Ids: [1, 3],        
       },
       7: {
         id: 7,
-        username: "francis_ford_coppola",
+        first_last_name: "francis_ford_coppola",
+        email: "thegodfather@aol.com",
         created_video_Ids: [2],
           }
     },
@@ -78,7 +80,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect email/password combination"],
     videoForm: ["Video title and description cannot be blank. You have failed to please Swimeo."],
   },
   session: { currentUserId: 7 }
