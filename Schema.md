@@ -51,6 +51,7 @@
 * user_id references users
 * video_id references video
 * index on [:video_id, :user_id], unique: true
+
 Polymorhpic association?
 
 
