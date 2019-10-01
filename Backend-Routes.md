@@ -10,7 +10,7 @@
 
 ## `users`
 * GET /api/users/:id - returns the user information of displayed videos and for the User Search feature
-* POST /api/users - sign up
+* POST /api/users - join (sign up)
 
 ## `session`
 * POST /api/session - log in
