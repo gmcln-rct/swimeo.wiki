@@ -11,6 +11,8 @@ Swimeo components are organized as follows:
 
 ***
 
+**Note:** Login and Join are handled by a modal
+
 
 # Individual Routes
 
@@ -18,15 +20,16 @@ The following routes will render components between NavBar and Footer within App
 
 * /
    * Home
-* /login
-   * SessionForm
+      * videoIndexItem
 
-* /signup
-   * SessionForm
+* /
+   * Splash
+      * videoIndexItem
+
 
 * /watch
    * videoIndex
-      * videoIndexItem
+      * sideBarItem
 
 * /users/:userId
    * ProfileComponent
